@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="img_sliderhtml.css">
+</head>
+<body>
+    <button class="btn" onclick="left()">
+        L
+    </button>
+
+    <div>
+        <img src="/WebProjects/images/flower1.jpg" alt="afd" id="demo" height="400px" width="400px">
+    </div>
+
+    <button class="btn" onclick="right()">
+        R
+    </button>
+
+    <script>
+        const a=["/WebProjects/images/flower1.jpg","/WebProjects/images/flower2.jpeg","/WebProjects/images/flower3.jpeg","/WebProjects/images/flower4.jpeg"];
+        var counter=0;
+        var size=a.length;
+
+        function left(){
+            if(counter==0)counter=size-1;
+            else counter=(counter-1)%size;
+            document.getElementById("demo").src=a[counter];
+        }
+
+        function right(){
+            counter=(counter+1)%size;
+            document.getElementById("demo").src=a[counter];
+        }
+    </script>
+</body>
+</html>

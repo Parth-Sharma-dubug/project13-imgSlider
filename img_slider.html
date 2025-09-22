@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <title>Title</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  
+  <link rel="stylesheet" href="img_sliderhtml.css">
+  
+</head>
+
+<body>
+
+    <button class="btn" onclick="left()">
+        L
+    </button>
+
+    <div id="cont">
+    <img src="/WebProjects/images/flower1.jpeg" alt="afd" id="demo" height="400px" width="400px">
+    </div>
+
+    <button class="btn" onclick="right()">
+        R
+    </button>
+
+
+    <script>
+        function left(){
+            var b=document.getElementById("demo").src;
+            var c=parseInt(b[47]);
+            if(c==1)c=4; 
+            else c=c-1;
+            var a="/WebProjects/images/flower"+c+".jpeg";
+            document.getElementById("demo").src=a;
+        } 
+
+        function right(){
+            var b=document.getElementById("demo").src;
+            var c=parseInt(b[47]);
+            if(c==4)c=1;
+            else c=c+1;
+            var a="/WebProjects/images/flower"+c+".jpeg";
+            document.getElementById("demo").src=a;
+        }
+    </script>
+
+</body>
+
+</html> 
+
